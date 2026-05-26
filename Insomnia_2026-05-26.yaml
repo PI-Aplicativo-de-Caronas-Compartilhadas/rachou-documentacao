@@ -1,0 +1,191 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: PI - Grupo 04
+meta:
+  id: wrk_100b4904be63418e80f186d7efc4d332
+  created: 1779817754997
+  modified: 1779817754997
+  description: ""
+collection:
+  - name: Rachou
+    meta:
+      id: fld_e9c4fa819301495ca920de384b52c85b
+      created: 1779817880853
+      modified: 1779817880853
+      sortKey: -1779817880853
+      description: ""
+    children:
+      - url: http://localhost:8080/usuarios
+        name: Cadastrar
+        meta:
+          id: req_cc335bb840114a10a12708f58eec11ba
+          created: 1779817897627
+          modified: 1779822798571
+          isPrivate: false
+          description: ""
+          sortKey: -1779818067418
+        method: POST
+        body:
+          mimeType: application/json
+          text: |
+            {
+              "nome": "Fabi Teste",
+              "email": "teste2@email.com",
+              "telefone": "(11)99999-1010",
+              "senha": "369852147456"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/usuarios
+        name: Atualizar
+        meta:
+          id: req_3ff8669ca2c24e8c83b86e3c70a66881
+          created: 1779817914175
+          modified: 1779823371695
+          isPrivate: false
+          description: ""
+          sortKey: -1779818067368
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |
+            {
+            	"id": 9,
+              "nome": "Joana Atualizado",
+              "email": "joana@email.com",
+              "telefone": "(11) 10102-9696",
+              "senha": "000123456789"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/usuarios/nome/Fabi
+        name: Buscar por nome
+        meta:
+          id: req_5ef3aa886d51452798974f11dfae11bd
+          created: 1779817928580
+          modified: 1779823053756
+          isPrivate: false
+          description: ""
+          sortKey: -1779818067243
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/usuarios/9
+        name: Buscar por Id
+        meta:
+          id: req_f89f6f6af5284cf19a33bc8dd168ef36
+          created: 1779817944527
+          modified: 1779823114336
+          isPrivate: false
+          description: ""
+          sortKey: -1779818067268
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/usuarios
+        name: Buscar todos
+        meta:
+          id: req_1f9aa2a862d243db9ee491ec16b5bc9b
+          created: 1779817961074
+          modified: 1779823356116
+          isPrivate: false
+          description: ""
+          sortKey: -1779818067318
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/usuarios/9
+        name: Excluir
+        meta:
+          id: req_c8f885a156294d44a37c72f331699dd0
+          created: 1779818040737
+          modified: 1779823377124
+          isPrivate: false
+          description: ""
+          sortKey: -1779818067343
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_2bf55290e26bee19bce1f10352542083f59a9fce
+    created: 1779817755005
+    modified: 1779817755005
+environments:
+  name: Base Environment
+  meta:
+    id: env_2bf55290e26bee19bce1f10352542083f59a9fce
+    created: 1779817755001
+    modified: 1779817755001
+    isPrivate: false
